@@ -21,7 +21,49 @@ SLIMS follows a **layered MVP-inspired architecture** for clear separation of re
 - **Backend (Model):** Node.js and Express REST APIs communicate with MongoDB for data storage and retrieval.
 
 ![UI Architecture](link-to-your-diagram.png)
+---
+## ⚙️ Installation & Setup
 
+### 📦 Prerequisites
+- Node.js (v14+)
+- MongoDB (local or Atlas)
+- npm / yarn
+
+### 🚀 Quickstart
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/yourusername/school-management-system.git
+cd school-management-system
+
+# 2. Install backend dependencies
+cd backend
+npm install
+
+# 3. Install frontend dependencies
+cd ../frontend
+npm install
+
+# 4. Add environment variables
+# backend/.env
+PORT=5000
+MONGO_URL=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+
+# frontend/.env
+REACT_APP_BASE_URL = http://localhost:5001
+
+# 5. Run the application
+# Start backend
+cd ../backend
+npm start
+
+# Start frontend
+cd ../frontend
+npm start
+```
+
+📍 Visit: `http://localhost:3000`
 ---
 
 ## 👥 User Roles and Workflows
@@ -95,9 +137,3 @@ Before starting, make sure you have:
 
 ---
 
-### 📦 Installation Steps
-
-#### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/jaimit-joshi/SES-Project.git
-cd SES-Project
