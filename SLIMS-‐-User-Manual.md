@@ -10,17 +10,7 @@ It allows efficient management of attendance, marks, and complaints through an e
 
 The system is developed using **ReactJS (Frontend)**, **Node.js + Express (Backend)**, and **MongoDB (Database)** to ensure flexibility, reliability, and performance.
 
----
 
-## 🧩 System Architecture
-
-SLIMS follows a **layered MVP-inspired architecture** for clear separation of responsibilities and maintainability.
-
-- **Frontend (View):** Built with ReactJS for dynamic and role-based UI.  
-- **Presentation Layer (Presenter):** Uses React hooks and state management to handle data flow between UI and backend.  
-- **Backend (Model):** Node.js and Express REST APIs communicate with MongoDB for data storage and retrieval.
-
-![UI Architecture](link-to-your-diagram.png)
 ---
 ## ⚙️ Installation & Setup
 
@@ -123,17 +113,6 @@ Students can view their progress, attendance, and raise complaints.
 5. Track progress in **My Complaints**.  
 
 ![Student Portal Screenshot](link-to-student-screenshot.png)
-
----
-
-## ⚙️ Installation & Deployment Guide
-
-### 🖥️ Prerequisites
-
-Before starting, make sure you have:
-- Node.js (v18 or higher)  
-- MongoDB (local or Atlas)  
-- npm or yarn  
 
 ---
 
