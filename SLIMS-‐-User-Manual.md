@@ -26,7 +26,7 @@ No local setup or installation is required — simply open the link in your brow
 SLIMS provides distinct interfaces and functionalities for three main user roles:
 
 ---
-###  Basic User Registration and Login
+### 🆕 Basic User Registration and Login
 - Click on Register and Register with your details as a Admin:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2f7e5dad-58d3-47d0-9ef2-a7abca39dacc"
@@ -41,6 +41,8 @@ SLIMS provides distinct interfaces and functionalities for three main user roles
        width="600" 
        height="350">
 </p>
+
+> 💡 **Note:** Markdown the credentials for future use. | Sample Credentials - Username: admin@gmail.com, Password: NEU@12345
 
 ### 🧑‍💼 Admin Dashboard
 
@@ -79,19 +81,41 @@ Admins oversee the entire system, including user management, attendance tracking
        height="350">
 </p>
 
-- Manage Teachers and Students (Add, Edit, Remove).  
+> 💡 **Note:** Markdown the credentials for future use. | Sample Credentials - Username: piyush@gmail.com, Password: NEU@12345
 
-- View and analyze attendance and performance reports.  
-- Review, respond to, and resolve complaints.  
-- Maintain overall system stability and user coordination.
+- Click on "Students" and  Add details to create new Student [Repeat this step to create multiple entiries]
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a297b4c8-b7c1-49fe-a887-ac1871c75815"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p>  
 
-#### 🖼️ Workflow
-1. Log in as an **Admin**.  
-2. Open **Dashboard → User Management** to view or edit users.  
-3. Go to **Reports → Attendance/Performance** to monitor data.  
-4. Access **Complaints → Manage Complaints** to review and resolve issues.  
+> 💡 **Note:** Markdown the credentials for future use. | Sample Credentials - Username: jaimit@gmail.com, Password: NEU@12345
 
-![Admin Dashboard Screenshot](link-to-admin-screenshot.png)
+- Click on "Notices" and  Add details to create new Notice if required.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ccf2f8a2-e6fe-4c83-a2a0-7897b707c96a" 
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p>  
+
+- Click on "Complaints" to view Complaints submitted by teacher or Student and to mark them as Pending or Resolved.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1f4595fd-b774-4efd-bf57-1b569780cb10"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+- Click on "Profile" to view or Edit details as needed.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1f4595fd-b774-4efd-bf57-1b569780cb10"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 
 ---
 
@@ -99,20 +123,52 @@ Admins oversee the entire system, including user management, attendance tracking
 
 Teachers handle student attendance, grading, and complaint responses.
 
-#### 🔹 Features
-- Mark daily attendance for assigned students.  
-- Add and update student grades.  
-- View and respond to student complaints.  
-- Monitor student performance trends.
+- Click on Login, Select Teacher and Login with the credentials used in earlier step. [Sample Credentials - Username: piyush@gmail.com, Password: NEU@12345], You should be able to view Teacher Dashboard now!
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a07cbc30-13e8-4ea9-b2e4-60d1828b3bd3"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 
-#### 🖼️ Workflow
-1. Log in as a **Teacher**.  
-2. Navigate to **Class Management → Attendance** to mark attendance.  
-3. Go to **Marks → Add/Update Grades** to manage student scores.  
-4. Open **Complaints → Review** to respond to student submissions.  
+- Click on "Class" from Sidebar and you should see all class and student Information
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/39a56620-88ec-4b63-ad98-a40a66d36b7b"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+  
+- Click on "View" for any student to Add Marks and Attendance as required.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4dd93ab1-b28d-4427-86ec-1bc8a75e2b2c"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 
-![Teacher Panel Screenshot](link-to-teacher-screenshot.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5ebe7cd2-4901-426e-ba44-b0fad6533566"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 
+- Click on "Complaint" and add a Complaint if required.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2da77d03-67cb-4f7a-81ea-41fbd45908be"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+- Click on "Profile" to view or Edit details as needed.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2148088f-1694-4315-83e1-6bf3ebb8bf97"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 ---
 
 ### 🎓 Student Portal
