@@ -103,7 +103,7 @@ Admins oversee the entire system, including user management, attendance tracking
 
 - Click on "Complaints" to view Complaints submitted by teacher or Student and to mark them as Pending or Resolved.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1f4595fd-b774-4efd-bf57-1b569780cb10"
+  <img src="https://github.com/user-attachments/assets/8c8179a5-9e77-46a2-99f7-0ddd29df06b1"
        alt="teacher" 
        width="600" 
        height="350">
@@ -217,7 +217,7 @@ Students access their academic information, attendance, and complaints from a pe
 
 - Click on "Profile" to view or Edit details as needed.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2148088f-1694-4315-83e1-6bf3ebb8bf97"
+  <img src="https://github.com/user-attachments/assets/6216bdbe-1053-44c4-ae5b-d957b9470d50"
        alt="teacher" 
        width="600" 
        height="350">
