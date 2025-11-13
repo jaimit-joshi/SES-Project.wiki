@@ -26,6 +26,9 @@ No local setup or installation is required — simply open the link in your brow
 SLIMS provides distinct interfaces and functionalities for three main user roles:
 
 ---
+###  Basic User Registration and Login
+- Click on Register and Register with your details as a Admin:
+<img width="2940" height="1616" alt="image" src="https://github.com/user-attachments/assets/dcd8f769-79d5-4a2b-aa5c-b61170aec20e" />
 
 ### 🧑‍💼 Admin Dashboard
 
