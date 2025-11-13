@@ -184,6 +184,45 @@ Students access their academic information, attendance, and complaints from a pe
        height="350">
 </p> 
 
+- Click on "Subjects" to view Academic Performance
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0cf7e43-82bf-4348-8eb1-8b1efea99dee"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+- Click on "Attendance" to view Subject wise Attendance in Table or Chart Format
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/66130ca7-c09d-4351-8466-ae18a197ee99"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d46e1907-960f-4b08-8330-c1f169967567"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+- Click on "Complaints" to view and submit Complaints if any.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/03d03fa8-6ca4-4c7a-a9c0-6486a831ed56"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
+- Click on "Profile" to view or Edit details as needed.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2148088f-1694-4315-83e1-6bf3ebb8bf97"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
+
 ---
 
 ## 🧠 Design Highlights
