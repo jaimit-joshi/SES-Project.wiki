@@ -29,10 +29,10 @@ SLIMS provides distinct interfaces and functionalities for three main user roles
 ###  Basic User Registration and Login
 - Click on Register and Register with your details as a Admin:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/dcd8f769-79d5-4a2b-aa5c-b61170aec20e" 
+  <img src="https://github.com/user-attachments/assets/2f7e5dad-58d3-47d0-9ef2-a7abca39dacc"
        alt="Admin Registration Screenshot" 
-       width="800" 
-       height="450">
+       width="600" 
+       height="350">
 </p>
 
 ### 🧑‍💼 Admin Dashboard
