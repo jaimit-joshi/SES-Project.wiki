@@ -91,7 +91,7 @@ Admins oversee the entire system, including user management, attendance tracking
        height="350">
 </p>  
 
-> 💡 **Note:** Markdown the credentials for future use. | Sample Credentials - Username: jaimit@gmail.com, Password: NEU@12345
+> 💡 **Note:** Markdown the credentials for future use. | Sample Credentials - Roll No: 202505, Name: Jaimit, Password: NEU@12345
 
 - Click on "Notices" and  Add details to create new Notice if required.
 <p align="center">
@@ -169,26 +169,20 @@ Teachers handle student attendance, grading, and complaint responses.
        width="600" 
        height="350">
 </p> 
+
 ---
 
 ### 🎓 Student Portal
 
 Students access their academic information, attendance, and complaints from a personalized dashboard.
 
-#### 🔹 Features
-- View attendance and grades in real time.  
-- Submit and track complaints.  
-- Receive updates and feedback from Teachers or Admins.  
-- Monitor overall academic progress.
-
-#### 🖼️ Workflow
-1. Log in as a **Student**.  
-2. Open **My Attendance** to see attendance percentage.  
-3. Go to **Marks → View Grades** for performance details.  
-4. Submit new issues under **Complaints → New Complaint**.  
-5. Track status updates in **My Complaints**.  
-
-![Student Portal Screenshot](link-to-student-screenshot.png)
+- Click on Login, Select Student and Login with the credentials used in earlier step. [Sample Credentials - Roll No: 202505, Name: Jaimit, Password: NEU@12345], You should be able to view Student Dashboard now!
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/28d81276-cec9-448a-a011-0e3125df83f3"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p> 
 
 ---
 
