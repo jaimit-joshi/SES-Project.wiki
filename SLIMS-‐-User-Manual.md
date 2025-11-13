@@ -35,12 +35,52 @@ SLIMS provides distinct interfaces and functionalities for three main user roles
        height="350">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ec3330e3-f5c8-46ea-bf3b-025dabd76706"
+       alt="Admin Registration Screenshot" 
+       width="600" 
+       height="350">
+</p>
+
 ### 🧑‍💼 Admin Dashboard
 
 Admins oversee the entire system, including user management, attendance tracking, and complaint resolution.
 
 #### 🔹 Features
+- You will now automatically be logged in as a Admin after Registration, and see Admin dashboard as such.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/81fa0f38-49f5-494c-93a7-4ca2e97976b6"
+       alt="Admin Registration Screenshot" 
+       width="600" 
+       height="350">
+</p>
+
+- Click on "Classes" and Add a New Class
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/42b9603f-5727-4e8d-88bd-e7621c8b2086"
+       alt="classes" 
+       width="600" 
+       height="350">
+</p>
+
+- Click on "Subject" and Choose the class you created in previous step and Add details to create new Subject
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e28686bf-71a4-4fde-90fd-7393a33ab550"
+       alt="subject" 
+       width="600" 
+       height="350">
+</p>
+
+- Click on "Teachers" and Choose the class and a subject you created in previous step and Add details to create new Teacher
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/16df051c-e560-4d8e-9a57-5dda75bb9830"
+       alt="teacher" 
+       width="600" 
+       height="350">
+</p>
+
 - Manage Teachers and Students (Add, Edit, Remove).  
+
 - View and analyze attendance and performance reports.  
 - Review, respond to, and resolve complaints.  
 - Maintain overall system stability and user coordination.
