@@ -85,7 +85,7 @@ Admins oversee the entire system, including user management, attendance tracking
 
 - Click on "Students" and  Add details to create new Student [Repeat this step to create multiple entiries]
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a297b4c8-b7c1-49fe-a887-ac1871c75815"
+  <img src="https://github.com/user-attachments/assets/613cc9f4-efac-441c-b752-d7dda289107b"
        alt="teacher" 
        width="600" 
        height="350">
@@ -95,7 +95,7 @@ Admins oversee the entire system, including user management, attendance tracking
 
 - Click on "Notices" and  Add details to create new Notice if required.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/613cc9f4-efac-441c-b752-d7dda289107b"
+  <img src="https://github.com/user-attachments/assets/90dd3c94-77a1-44af-8a5f-3a1ae1177d27"
        alt="teacher" 
        width="600" 
        height="350">
