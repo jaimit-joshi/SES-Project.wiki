@@ -95,7 +95,7 @@ Admins oversee the entire system, including user management, attendance tracking
 
 - Click on "Notices" and  Add details to create new Notice if required.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ccf2f8a2-e6fe-4c83-a2a0-7897b707c96a" 
+  <img src="https://github.com/user-attachments/assets/613cc9f4-efac-441c-b752-d7dda289107b"
        alt="teacher" 
        width="600" 
        height="350">
@@ -217,7 +217,7 @@ Students access their academic information, attendance, and complaints from a pe
 
 - Click on "Profile" to view or Edit details as needed.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6216bdbe-1053-44c4-ae5b-d957b9470d50"
+  <img src="https://github.com/user-attachments/assets/67446a15-3c1b-4ab2-8c4a-e7abcc732a31"
        alt="teacher" 
        width="600" 
        height="350">
