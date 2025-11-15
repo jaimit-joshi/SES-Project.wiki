@@ -48,7 +48,6 @@ SLIMS provides distinct interfaces and functionalities for three main user roles
 
 Admins oversee the entire system, including user management, attendance tracking, and complaint resolution.
 
-#### 🔹 Features
 - You will now automatically be logged in as a Admin after Registration, and see Admin dashboard as such.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/81fa0f38-49f5-494c-93a7-4ca2e97976b6"
