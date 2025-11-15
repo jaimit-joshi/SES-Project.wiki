@@ -177,7 +177,7 @@ Students access their academic information, attendance, and complaints from a pe
 
 - Click on Login, Select Student and Login with the credentials used in earlier step. [Sample Credentials - Roll No: 202505, Name: Jaimit, Password: NEU@12345], You should be able to view Student Dashboard now!
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/28d81276-cec9-448a-a011-0e3125df83f3"
+  <img src="https://github.com/user-attachments/assets/736650df-2589-4be3-8771-686fbc7f988a"
        alt="teacher" 
        width="600" 
        height="350">
@@ -185,7 +185,7 @@ Students access their academic information, attendance, and complaints from a pe
 
 - Click on "Subjects" to view Academic Performance
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e0cf7e43-82bf-4348-8eb1-8b1efea99dee"
+  <img src="https://github.com/user-attachments/assets/fe5120dc-ddcd-4dd6-91af-f219287cfca5"
        alt="teacher" 
        width="600" 
        height="350">
